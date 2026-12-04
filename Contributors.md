@@ -3,6 +3,7 @@
 - [Nagam Sai Pavan Kumar] - Hello All
 - [Vivek Pethkar](https://github.com/vivekpethkar19) - Hello, this is my first open-source contribution!
 [Yash kumar](https://github.com/yashkumar8218-pixel) - Hello Yash here.
+- [Yashraj](https://github.com/ShivamNotfound) - Hello, have a great day!
 - [Jonathan Quinteros](https://github.com)
 - [Andrew Chen](https://github.com/seek3wl) - Hey, I'm Andrew. This is my first contribution to open source!
 - [David](https://github.com/Adirahu) - Hi, I'm David and this is my first contribution to open source.
